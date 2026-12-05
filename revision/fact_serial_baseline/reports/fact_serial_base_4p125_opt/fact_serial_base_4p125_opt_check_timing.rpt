@@ -1,0 +1,182 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
+| Date              : Wed Dec  2 19:37:37 2026
+| Host              : build-host running 64-bit major release  (build 9200)
+| Command           : check_timing -verbose -file fact_serial_base_4p125_opt_check_timing.rpt
+| Design            : fact_serial_base
+| Device            : xczu9eg-ffvb1156
+| Speed File        : -2  PRODUCTION 1.30 05-15-2022
+| Design State      : Physopt postRoute
+| Temperature Grade : E
+--------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (0)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (0)
+5. checking no_input_delay (27)
+6. checking no_output_delay (54)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (0)
+10. checking partial_input_delay (0)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (0)
+------------------------
+ There are 0 register/latch pins with no clock.
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (0)
+------------------------------------------------
+ There are 0 pins that are not constrained for maximum delay.
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay (27)
+-------------------------------
+ There are 27 input ports with no input delay specified. (HIGH)
+
+cfg_cin[0]
+cfg_cin[1]
+cfg_cin[2]
+cfg_cin[3]
+cfg_cin[4]
+cfg_cout[0]
+cfg_cout[1]
+cfg_cout[2]
+cfg_cout[3]
+cfg_cout[4]
+cfg_nh[0]
+cfg_nh[1]
+cfg_nh[2]
+cfg_nh[3]
+cfg_nh[4]
+cfg_nh[5]
+cfg_nh[6]
+cfg_nh[7]
+cfg_nh[8]
+rst
+task_start
+x_data[0]
+x_data[1]
+x_data[2]
+x_data[3]
+x_valid
+y_ready
+
+ There are 0 input ports with no input delay but user has a false path constraint.
+
+
+6. checking no_output_delay (54)
+--------------------------------
+ There are 54 ports with no output delay specified. (HIGH)
+
+cfg_error
+task_busy
+task_done
+tile_ci_base[0]
+tile_ci_base[1]
+tile_ci_base[2]
+tile_ci_base[3]
+tile_ci_base[4]
+tile_ci_cnt[0]
+tile_ci_cnt[1]
+tile_ci_cnt[2]
+tile_co_base[0]
+tile_co_base[1]
+tile_co_base[2]
+tile_co_base[3]
+tile_co_base[4]
+tile_co_cnt[0]
+tile_co_cnt[1]
+tile_co_cnt[2]
+tile_req_valid
+x_ready
+y_data[0]
+y_data[10]
+y_data[11]
+y_data[12]
+y_data[13]
+y_data[14]
+y_data[15]
+y_data[16]
+y_data[17]
+y_data[18]
+y_data[19]
+y_data[1]
+y_data[20]
+y_data[21]
+y_data[22]
+y_data[23]
+y_data[24]
+y_data[25]
+y_data[26]
+y_data[27]
+y_data[28]
+y_data[29]
+y_data[2]
+y_data[30]
+y_data[31]
+y_data[3]
+y_data[4]
+y_data[5]
+y_data[6]
+y_data[7]
+y_data[8]
+y_data[9]
+y_valid
+
+ There are 0 ports with no output delay but user has a false path constraint
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (0)
+---------------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay (0)
+------------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+

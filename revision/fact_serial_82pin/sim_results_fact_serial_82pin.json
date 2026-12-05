@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "interface": "82-pin non-OOC 1-sample/cycle wrapper (fact_serial_82pin)",
+  "cases": [
+    {
+      "cin": 1,
+      "cout": 1,
+      "rx": 1024,
+      "mismatches": 0,
+      "cycles": 2363
+    },
+    {
+      "cin": 2,
+      "cout": 1,
+      "rx": 1024,
+      "mismatches": 0,
+      "cycles": 3590
+    },
+    {
+      "cin": 4,
+      "cout": 1,
+      "rx": 1024,
+      "mismatches": 0,
+      "cycles": 6038
+    },
+    {
+      "cin": 4,
+      "cout": 4,
+      "rx": 4096,
+      "mismatches": 0,
+      "cycles": 12182
+    },
+    {
+      "cin": 8,
+      "cout": 8,
+      "rx": 8192,
+      "mismatches": 0,
+      "cycles": 46838
+    }
+  ],
+  "ola_3block_cases": [
+    {
+      "cin": 1,
+      "cout": 1,
+      "checked": 2046,
+      "mismatches": 0,
+      "cycles_per_block": 2363
+    },
+    {
+      "cin": 4,
+      "cout": 1,
+      "checked": 2046,
+      "mismatches": 0,
+      "cycles_per_block": 6038
+    },
+    {
+      "cin": 4,
+      "cout": 4,
+      "checked": 8184,
+      "mismatches": 0,
+      "cycles_per_block": 12182
+    }
+  ]
+}

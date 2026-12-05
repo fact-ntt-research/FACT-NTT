@@ -1,0 +1,27 @@
+{
+  "summary": {
+    "top": "fact_serial_82pin",
+    "part": "xczu9eg-ffvb1156-2-e",
+    "mode": "non-OOC",
+    "vivado_version": "2024.2",
+    "over_period_ns": "3.850",
+    "target_period_ns": "4.125",
+    "wns_ns": "0.275",
+    "whs_ns": "0.008",
+    "wns_200mhz_ns": "1.150",
+    "route_errors": "0"
+  },
+  "util": {
+    "clb_luts": 99516,
+    "clb_regs": 91516,
+    "clb_tiles": 18210,
+    "bram_tiles": 292.0,
+    "dsp": 384,
+    "bonded_iob": 82
+  },
+  "power": {
+    "total_w": 6.1,
+    "dynamic_w": 5.446,
+    "static_w": 0.654
+  }
+}

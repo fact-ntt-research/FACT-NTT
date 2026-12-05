@@ -1,0 +1,14 @@
+List of CLB Tiles
+CLEM_X55Y65
+CLEL_R_X55Y65
+CLEL_R_X54Y65
+CLEM_X51Y319
+CLEM_X39Y125
+CLEL_R_X39Y125
+
+List of Congested Nets
+g_int8.u_p1/u_prod/u_core/u_core/u_minus_step/lane_x0[10]_1466[3]
+g_int8.u_p1/u_prod/u_core/u_core/u_minus_step/lane_x2[10]_1498[3]
+g_int8.u_p1/u_prod/u_core/u_core/u_minus_step/g_unified_lane.u_lane_group/g_lane[0].g_lane0.u_lane/mul_inverse_pipe_q_reg[2]_rep__4_0
+g_int8.u_p1/u_prod/u_core/u_core/u_minus_step/g_unified_lane.u_lane_group/g_lane[1].g_lane_n.u_lane/inv_x0_pipe_q_reg[2]_966[11]
+

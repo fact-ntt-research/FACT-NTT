@@ -1,0 +1,10 @@
+top=fact_int4_wide_tiled_top
+part=xc7vx690tffg1761-2
+mode=out_of_context
+vivado_version=2024.2
+signed_period_ns=6.666
+wns_ns=0.034
+whs_ns=0.058
+relax_period_ns=8.000
+wns_relax_ns=1.368
+route_errors=0

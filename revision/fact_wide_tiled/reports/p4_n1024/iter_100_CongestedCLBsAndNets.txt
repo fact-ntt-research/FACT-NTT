@@ -1,0 +1,8 @@
+List of CLB Tiles
+CLEM_X53Y285
+CLEL_R_X53Y285
+
+List of Congested Nets
+u_core/u_prod/u_core/u_core/u_minus_step/g_unified_lane.u_lane_group/g_lane[12].g_lane_n.u_lane/inv_x0_pipe_q_reg[2]_1218[8]
+u_core/u_prod/u_core/u_core/u_minus_step/lane_x0[12]_1445[8]
+

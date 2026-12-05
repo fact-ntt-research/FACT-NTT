@@ -1,0 +1,112 @@
+[
+  {
+    "precision": "INT4",
+    "N": 1024,
+    "cin": 1,
+    "mode": "fused",
+    "total_cycles": 359,
+    "compute_cycles": 299,
+    "raw_core_cycles": 283,
+    "accum_cycles": 0,
+    "mismatches": 0
+  },
+  {
+    "precision": "INT4",
+    "N": 1024,
+    "cin": 2,
+    "mode": "fused",
+    "total_cycles": 594,
+    "compute_cycles": 502,
+    "raw_core_cycles": 464,
+    "accum_cycles": 0,
+    "mismatches": 0
+  },
+  {
+    "precision": "INT4",
+    "N": 1024,
+    "cin": 2,
+    "mode": "separate",
+    "total_cycles": 723,
+    "compute_cycles": 598,
+    "raw_core_cycles": 566,
+    "accum_cycles": 24,
+    "mismatches": 0
+  },
+  {
+    "precision": "INT4",
+    "N": 1024,
+    "cin": 4,
+    "mode": "fused",
+    "total_cycles": 1058,
+    "compute_cycles": 902,
+    "raw_core_cycles": 820,
+    "accum_cycles": 0,
+    "mismatches": 0
+  },
+  {
+    "precision": "INT4",
+    "N": 1024,
+    "cin": 4,
+    "mode": "separate",
+    "total_cycles": 1447,
+    "compute_cycles": 1196,
+    "raw_core_cycles": 1132,
+    "accum_cycles": 72,
+    "mismatches": 0
+  },
+  {
+    "precision": "INT8",
+    "N": 1024,
+    "cin": 1,
+    "mode": "fused",
+    "total_cycles": 364,
+    "compute_cycles": 299,
+    "raw_core_cycles": 283,
+    "accum_cycles": 0,
+    "mismatches": 0
+  },
+  {
+    "precision": "INT8",
+    "N": 1024,
+    "cin": 2,
+    "mode": "fused",
+    "total_cycles": 599,
+    "compute_cycles": 502,
+    "raw_core_cycles": 464,
+    "accum_cycles": 0,
+    "mismatches": 0
+  },
+  {
+    "precision": "INT8",
+    "N": 1024,
+    "cin": 2,
+    "mode": "separate",
+    "total_cycles": 733,
+    "compute_cycles": 598,
+    "raw_core_cycles": 566,
+    "accum_cycles": 29,
+    "mismatches": 0
+  },
+  {
+    "precision": "INT8",
+    "N": 1024,
+    "cin": 4,
+    "mode": "fused",
+    "total_cycles": 1063,
+    "compute_cycles": 902,
+    "raw_core_cycles": 820,
+    "accum_cycles": 0,
+    "mismatches": 0
+  },
+  {
+    "precision": "INT8",
+    "N": 1024,
+    "cin": 4,
+    "mode": "separate",
+    "total_cycles": 1467,
+    "compute_cycles": 1196,
+    "raw_core_cycles": 1132,
+    "accum_cycles": 87,
+    "mismatches": 0
+  }
+]

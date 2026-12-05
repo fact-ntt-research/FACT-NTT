@@ -1,0 +1,10 @@
+top=fact_wide_tiled_matrix
+part=xc7vx690tffg1761-2
+mode=out_of_context
+vivado_version=2024.2
+signed_period_ns=7.692
+wns_ns=0.172
+whs_ns=0.061
+relax_period_ns=8.333
+wns_relax_ns=0.813
+route_errors=0

@@ -1,0 +1,8 @@
+List of CLB Tiles
+CLEM_X39Y212
+CLEL_R_X39Y212
+
+List of Congested Nets
+g_int4.u_p1/u_prod/u_core/u_core/u_minus_step/g_unified_lane.u_lane_group/g_lane[0].g_lane0.u_lane/mul_inverse_pipe_q_reg[2]_rep__3_0
+g_int4.u_p1/u_prod/u_core/u_core/u_minus_step/lane_x2[1]_626[1]
+

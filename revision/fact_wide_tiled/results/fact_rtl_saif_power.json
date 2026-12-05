@@ -1,0 +1,20 @@
+{
+  "1x1": {
+    "total_w": 5.366,
+    "dynamic_w": 4.717,
+    "static_w": 0.649,
+    "matched_nets": 13934,
+    "total_nets": 299378,
+    "match_pct": 4.65,
+    "rpt": "<vivado_work>"
+  },
+  "16x16": {
+    "total_w": 5.412,
+    "dynamic_w": 4.763,
+    "static_w": 0.649,
+    "matched_nets": 16201,
+    "total_nets": 299378,
+    "match_pct": 5.41,
+    "rpt": "<vivado_work>"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "platform": "xczu9eg-ffvb1156-2-e / Vivado 2024.2 (Build 5239630)",
+  "folded_1x16_eql": 122704.0,
+  "fact_int4_eql": 206189.0,
+  "parallel_2x32_eql": 362875.0,
+  "fact_int4_5ns_sta": {
+    "period_ns": 5.0,
+    "mhz": 200.0,
+    "wns_ns": 0.921,
+    "whs_ns": 0.01,
+    "failing_endpoints": 0,
+    "total_endpoints": 204243
+  },
+  "runtime_comparison": [
+    {
+      "cin": 1,
+      "folded_1x16_zu9eg": {
+        "counter_cyc": 813,
+        "s2d_cyc": 831,
+        "full_tx_cyc": 2885,
+        "s2d_us": 3.427875,
+        "full_tx_us": 11.900625,
+        "adp_s2d_keql_us": 420.6139739999999,
+        "adp_full_tx_keql_us": 1460.2542899999999,
+        "energy_tot_s2d_uj": 9.745448625,
+        "energy_dyn_s2d_uj": 7.575603749999999
+      },
+      "parallel_2x32_zu9eg": {
+        "counter_cyc": 332,
+        "s2d_cyc": 342,
+        "full_tx_cyc": 2396,
+        "s2d_us": 1.6245,
+        "full_tx_us": 11.381,
+        "adp_s2d_keql_us": 589.4904375,
+        "adp_full_tx_keql_us": 4129.880375,
+        "energy_tot_s2d_uj": 11.4835905,
+        "energy_dyn_s2d_uj": 10.409796000000002
+      },
+      "fact_int4_zu9eg": {
+        "core_cyc": 283,
+        "wall_cyc": 299,
+        "s2d_cyc": 307,
+        "full_tx_cyc": 2356,
+        "s2d_us": 1.266375,
+        "full_tx_us": 9.7185,
+        "adp_s2d_keql_us": 261.112594875,
+        "adp_full_tx_keql_us": 2003.8477965,
+        "energy_tot_s2d_uj": 7.622311125,
+        "energy_dyn_s2d_uj": 6.794101875000001
+      },
+      "fact_advantage_vs_folded16": {
+        "s2d_speedup": 2.7068403908794787,
+        "full_tx_speedup": 1.2245331069609506,
+        "adp_s2d_ratio": 1.6108528744136472,
+        "adp_full_tx_ratio_folded_over_fact": 0.7287251519554219,
+        "tot_energy_s2d_saving_pct": 21.785939074713447,
+        "dyn_energy_s2d_saving_pct": 10.316034217074755
+      }
+    },
+    {
+      "cin": 2,
+      "folded_1x16_zu9eg": {
+        "counter_cyc": 1428,
+        "s2d_cyc": 1446,
+        "full_tx_cyc": 4524,
+        "s2d_us": 5.96475,
+        "full_tx_us": 18.6615,
+        "adp_s2d_keql_us": 731.898684,
+        "adp_full_tx_keql_us": 2289.8406959999998,
+        "energy_tot_s2d_uj": 16.95778425,
+        "energy_dyn_s2d_uj": 13.182097500000001
+      },
+      "parallel_2x32_zu9eg": {
+        "counter_cyc": 554,
+        "s2d_cyc": 564,
+        "full_tx_cyc": 3642,
+        "s2d_us": 2.679,
+        "full_tx_us": 17.2995,
+        "adp_s2d_keql_us": 972.142125,
+        "adp_full_tx_keql_us": 6277.5560625,
+        "energy_tot_s2d_uj": 18.937851,
+        "energy_dyn_s2d_uj": 17.167032
+      },
+      "fact_int4_zu9eg": {
+        "core_cyc": 464,
+        "wall_cyc": 502,
+        "s2d_cyc": 510,
+        "full_tx_cyc": 3583,
+        "s2d_us": 2.10375,
+        "full_tx_us": 14.779875,
+        "adp_s2d_keql_us": 433.77010874999996,
+        "adp_full_tx_keql_us": 3047.447646375,
+        "energy_tot_s2d_uj": 12.66247125,
+        "energy_dyn_s2d_uj": 11.286618749999999
+      },
+      "fact_advantage_vs_folded16": {
+        "s2d_speedup": 2.8352941176470594,
+        "full_tx_speedup": 1.2626290817750487,
+        "adp_s2d_ratio": 1.6872962641642606,
+        "adp_full_tx_ratio_folded_over_fact": 0.7513962376757517,
+        "tot_energy_s2d_saving_pct": 25.329447153451078,
+        "dyn_energy_s2d_saving_pct": 14.379189275454852
+      }
+    },
+    {
+      "cin": 4,
+      "folded_1x16_zu9eg": {
+        "counter_cyc": 2658,
+        "s2d_cyc": 2676,
+        "full_tx_cyc": 7802,
+        "s2d_us": 11.0385,
+        "full_tx_us": 32.18325,
+        "adp_s2d_keql_us": 1354.468104,
+        "adp_full_tx_keql_us": 3949.013508,
+        "energy_tot_s2d_uj": 31.382455500000003,
+        "energy_dyn_s2d_uj": 24.395085
+      },
+      "parallel_2x32_zu9eg": {
+        "counter_cyc": 998,
+        "s2d_cyc": 1008,
+        "full_tx_cyc": 6134,
+        "s2d_us": 4.788,
+        "full_tx_us": 29.1365,
+        "adp_s2d_keql_us": 1737.4455,
+        "adp_full_tx_keql_us": 10572.9074375,
+        "energy_tot_s2d_uj": 33.846372,
+        "energy_dyn_s2d_uj": 30.681504000000004
+      },
+      "fact_int4_zu9eg": {
+        "core_cyc": 820,
+        "wall_cyc": 902,
+        "s2d_cyc": 910,
+        "full_tx_cyc": 6031,
+        "s2d_us": 3.75375,
+        "full_tx_us": 24.877875,
+        "adp_s2d_keql_us": 773.98195875,
+        "adp_full_tx_keql_us": 5129.544168375,
+        "energy_tot_s2d_uj": 22.59382125,
+        "energy_dyn_s2d_uj": 20.13886875
+      },
+      "fact_advantage_vs_folded16": {
+        "s2d_speedup": 2.940659340659341,
+        "full_tx_speedup": 1.2936494776985574,
+        "adp_s2d_ratio": 1.749999581627845,
+        "adp_full_tx_ratio_folded_over_fact": 0.769856614618257,
+        "tot_energy_s2d_saving_pct": 28.004928581831333,
+        "dyn_energy_s2d_saving_pct": 17.44702365251034
+      }
+    }
+  ]
+}

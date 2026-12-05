@@ -1,0 +1,22 @@
+{
+  "top": "ntt46_zero_pad_p520_n1024_1x32_folded_local_core",
+  "part": "xczu9eg-ffvb1156-2-e",
+  "vivado_version": "2024.2",
+  "init_period_ns": "4.125",
+  "signed_period_ns": "4.875",
+  "route_errors": "0",
+  "wns_ns": "0.045",
+  "whs_ns": "0.007",
+  "util": {
+    "clb_luts": 107390,
+    "clb_regs": 47928,
+    "clb_tiles": 19130,
+    "bram_tiles": 362.0,
+    "dsp": 258
+  },
+  "power": {
+    "total_w": 4.501,
+    "dynamic_w": 3.857,
+    "static_w": 0.644
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "panel_a_int4_min_max_gmacs": [
+    176.67,
+    269.61
+  ],
+  "panel_a_int8_min_max_gmacs": [
+    143.75,
+    222.13
+  ],
+  "panel_b_total_separate": [
+    359,
+    723,
+    1447
+  ],
+  "panel_b_total_fused": [
+    359,
+    594,
+    1058
+  ],
+  "panel_b_reduction_4x1_pct": 26.88,
+  "panel_c_base_fact_lut_ff_dsp_bram": [
+    98771.0,
+    90443.0,
+    384.0,
+    292.0
+  ]
+}

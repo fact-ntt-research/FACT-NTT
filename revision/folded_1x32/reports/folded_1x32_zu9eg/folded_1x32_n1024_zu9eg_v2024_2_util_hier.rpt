@@ -1,0 +1,77 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
+| Date         : Thu Dec  3 18:37:35 2026
+| Host         : build-host running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -hierarchical_depth 4 -file folded_1x32_n1024_zu9eg_v2024_2_util_hier.rpt
+| Design       : ntt46_zero_pad_p520_n1024_1x32_folded_local_core
+| Device       : xczu9eg-ffvb1156-2-e
+| Speed File   : -2
+| Design State : Physopt postRoute
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++------------------------------------------------------+-------------------------------------------------+------------+------------+---------+------+-------+--------+--------+------+------------+
+|                       Instance                       |                      Module                     | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | URAM | DSP Blocks |
++------------------------------------------------------+-------------------------------------------------+------------+------------+---------+------+-------+--------+--------+------+------------+
+| ntt46_zero_pad_p520_n1024_1x32_folded_local_core     |                                           (top) |     107390 |      94460 |    7104 | 5826 | 47928 |     42 |    640 |    0 |        258 |
+|   (ntt46_zero_pad_p520_n1024_1x32_folded_local_core) |                                           (top) |          6 |          6 |       0 |    0 |   670 |      0 |      0 |    0 |          0 |
+|   g_input_store[0].u_h_store                         |           ntt46_mrec_direct_input_channel_store |       2564 |       1868 |     696 |    0 |   639 |      0 |      0 |    0 |          0 |
+|   g_input_store[0].u_x_store                         |         ntt46_mrec_direct_input_channel_store_0 |       2575 |       1879 |     696 |    0 |   638 |      0 |      0 |    0 |          0 |
+|   g_input_store[1].u_h_store                         |         ntt46_mrec_direct_input_channel_store_1 |       2563 |       1867 |     696 |    0 |   639 |      0 |      0 |    0 |          0 |
+|   g_input_store[1].u_x_store                         |         ntt46_mrec_direct_input_channel_store_2 |       2563 |       1867 |     696 |    0 |   638 |      0 |      0 |    0 |          0 |
+|   g_input_store[2].u_h_store                         |         ntt46_mrec_direct_input_channel_store_3 |       2568 |       1872 |     696 |    0 |   639 |      0 |      0 |    0 |          0 |
+|   g_input_store[2].u_x_store                         |         ntt46_mrec_direct_input_channel_store_4 |       2563 |       1867 |     696 |    0 |   638 |      0 |      0 |    0 |          0 |
+|   g_input_store[3].u_h_store                         |         ntt46_mrec_direct_input_channel_store_5 |       2573 |       1877 |     696 |    0 |   639 |      0 |      0 |    0 |          0 |
+|   g_input_store[3].u_x_store                         |         ntt46_mrec_direct_input_channel_store_6 |       2573 |       1877 |     696 |    0 |   637 |      0 |      0 |    0 |          0 |
+|   g_result_store[0].u_result_store                   |                           ntt46_mrec_word_store |        384 |          0 |     384 |    0 |     0 |      0 |      0 |    0 |          0 |
+|   g_result_store[1].u_result_store                   |                         ntt46_mrec_word_store_7 |        384 |          0 |     384 |    0 |     0 |      0 |      0 |    0 |          0 |
+|   g_result_store[2].u_result_store                   |                         ntt46_mrec_word_store_8 |        384 |          0 |     384 |    0 |     0 |      0 |      0 |    0 |          0 |
+|   g_result_store[3].u_result_store                   |                         ntt46_mrec_word_store_9 |        992 |        608 |     384 |    0 |     0 |      0 |      0 |    0 |          0 |
+|   u_read_scale                                       |                    ntt46_mrec_modmul_const_pipe |        324 |        323 |       0 |    1 |    81 |      0 |      0 |    0 |          2 |
+|     u_mul                                            |                      ntt46_mrec_modmul_pipe_187 |        324 |        323 |       0 |    1 |    81 |      0 |      0 |    0 |          2 |
+|   u_tile                                             |      ntt46_zero_pad_n1024_1x32_folded_conv_tile |      84397 |      78572 |       0 | 5825 | 42070 |     42 |    640 |    0 |        256 |
+|     (u_tile)                                         |      ntt46_zero_pad_n1024_1x32_folded_conv_tile |        159 |        153 |       0 |    6 |   647 |      0 |      0 |    0 |          0 |
+|     u_acc_spec_store                                 |         ntt46_mrec_radix4_slot32_store_sameaddr |        966 |        966 |       0 |    0 |     0 |      0 |    128 |    0 |          0 |
+|     u_bidir32                                        |              ntt46_mrec_radix4_bidir_core_n1024 |      76205 |      70692 |       0 | 5513 | 39797 |     42 |    256 |    0 |        224 |
+|       (u_bidir32)                                    |              ntt46_mrec_radix4_bidir_core_n1024 |       5019 |       5019 |       0 |    0 |  3036 |      0 |      0 |    0 |          0 |
+|       u_step                                         |            ntt46_mrec_radix4_bidir_step32_n1024 |      58041 |      52528 |       0 | 5513 | 34315 |     42 |      0 |    0 |        224 |
+|         (u_step)                                     |            ntt46_mrec_radix4_bidir_step32_n1024 |          1 |          1 |       0 |    0 |  2497 |      0 |      0 |    0 |          0 |
+|         u_lane_group                                 |            ntt46_mrec_radix4_bidir_lane32_group |      57128 |      51615 |       0 | 5513 | 31818 |      0 |      0 |    0 |        224 |
+|         u_tw_fwd1024                                 |                 ntt46_mrec_radix4_twiddle32_rom |          0 |          0 |       0 |    0 |     0 |     21 |      0 |    0 |          0 |
+|         u_tw_inv1024                                 | ntt46_mrec_radix4_twiddle32_rom__parameterized0 |        912 |        912 |       0 |    0 |     0 |     21 |      0 |    0 |          0 |
+|       u_store0                                       |      ntt46_mrec_radix4_slot32_store_sameaddr_27 |       5893 |       5893 |       0 |    0 |     0 |      0 |    128 |    0 |          0 |
+|       u_store1                                       |      ntt46_mrec_radix4_slot32_store_sameaddr_28 |       1294 |       1294 |       0 |    0 |     0 |      0 |    128 |    0 |          0 |
+|       u_writer                                       |      ntt46_mrec_radix4_transpose_writer32_n1024 |       5973 |       5973 |       0 |    0 |  2446 |      0 |      0 |    0 |          0 |
+|     u_h_spec_store                                   |      ntt46_mrec_radix4_slot32_store_sameaddr_10 |        623 |        623 |       0 |    0 |     0 |      0 |    128 |    0 |          0 |
+|     u_mac                                            |                  ntt46_mrec_spectral_mac32_pipe |       5801 |       5495 |       0 |  306 |  1626 |      0 |      0 |    0 |         32 |
+|       (u_mac)                                        |                  ntt46_mrec_spectral_mac32_pipe |        502 |        196 |       0 |  306 |   634 |      0 |      0 |    0 |          0 |
+|       g_mul[0].u_mul                                 |                          ntt46_mrec_modmul_pipe |        332 |        332 |       0 |    0 |    62 |      0 |      0 |    0 |          2 |
+|       g_mul[10].u_mul                                |                       ntt46_mrec_modmul_pipe_12 |        332 |        332 |       0 |    0 |    62 |      0 |      0 |    0 |          2 |
+|       g_mul[11].u_mul                                |                       ntt46_mrec_modmul_pipe_13 |        331 |        331 |       0 |    0 |    62 |      0 |      0 |    0 |          2 |
+|       g_mul[12].u_mul                                |                       ntt46_mrec_modmul_pipe_14 |        331 |        331 |       0 |    0 |    62 |      0 |      0 |    0 |          2 |
+|       g_mul[13].u_mul                                |                       ntt46_mrec_modmul_pipe_15 |        332 |        332 |       0 |    0 |    62 |      0 |      0 |    0 |          2 |
+|       g_mul[14].u_mul                                |                       ntt46_mrec_modmul_pipe_16 |        331 |        331 |       0 |    0 |    62 |      0 |      0 |    0 |          2 |
+|       g_mul[15].u_mul                                |                       ntt46_mrec_modmul_pipe_17 |        331 |        331 |       0 |    0 |    62 |      0 |      0 |    0 |          2 |
+|       g_mul[1].u_mul                                 |                       ntt46_mrec_modmul_pipe_18 |        331 |        331 |       0 |    0 |    62 |      0 |      0 |    0 |          2 |
+|       g_mul[2].u_mul                                 |                       ntt46_mrec_modmul_pipe_19 |        331 |        331 |       0 |    0 |    62 |      0 |      0 |    0 |          2 |
+|       g_mul[3].u_mul                                 |                       ntt46_mrec_modmul_pipe_20 |        331 |        331 |       0 |    0 |    62 |      0 |      0 |    0 |          2 |
+|       g_mul[4].u_mul                                 |                       ntt46_mrec_modmul_pipe_21 |        331 |        331 |       0 |    0 |    62 |      0 |      0 |    0 |          2 |
+|       g_mul[5].u_mul                                 |                       ntt46_mrec_modmul_pipe_22 |        331 |        331 |       0 |    0 |    62 |      0 |      0 |    0 |          2 |
+|       g_mul[6].u_mul                                 |                       ntt46_mrec_modmul_pipe_23 |        331 |        331 |       0 |    0 |    62 |      0 |      0 |    0 |          2 |
+|       g_mul[7].u_mul                                 |                       ntt46_mrec_modmul_pipe_24 |        331 |        331 |       0 |    0 |    62 |      0 |      0 |    0 |          2 |
+|       g_mul[8].u_mul                                 |                       ntt46_mrec_modmul_pipe_25 |        331 |        331 |       0 |    0 |    62 |      0 |      0 |    0 |          2 |
+|       g_mul[9].u_mul                                 |                       ntt46_mrec_modmul_pipe_26 |        331 |        331 |       0 |    0 |    62 |      0 |      0 |    0 |          2 |
+|     u_x_spec_store                                   |      ntt46_mrec_radix4_slot32_store_sameaddr_11 |        649 |        649 |       0 |    0 |     0 |      0 |    128 |    0 |          0 |
++------------------------------------------------------+-------------------------------------------------+------------+------------+---------+------+-------+--------+--------+------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

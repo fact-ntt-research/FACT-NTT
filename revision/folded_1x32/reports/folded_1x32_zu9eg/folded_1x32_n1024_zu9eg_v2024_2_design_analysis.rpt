@@ -1,0 +1,50 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
+| Date         : Thu Dec  3 18:37:38 2026
+| Host         : build-host running 64-bit major release  (build 9200)
+| Command      : report_design_analysis -timing -logic_level_distribution -max_paths 10 -file folded_1x32_n1024_zu9eg_v2024_2_design_analysis.rpt
+| Design       : ntt46_zero_pad_p520_n1024_1x32_folded_local_core
+| Device       : xczu9eg
+| Design State : Routed
+--------------------------------------------------------------------------------------------------------------------------------------------------
+
+Report Design Analysis
+
+Table of Contents
+-----------------
+1. Setup Path Characteristics 1-10
+2. Logic Level Distribution
+
+1. Setup Path Characteristics 1-10
+----------------------------------
+
++----------+-------------+------------+-------------+------------+------------+-------+-------------------+--------------------+-------------------+--------------+--------+----------------------------------------------------------------------------------------------------------------------------------------------+-------------------+-----------------+-----------+----------------+--------------+---------------+---------+-------------+------------+------------+---------------------------+-------------------------+---------------------------+-----------------------------+
+|   Paths  | Requirement | Path Delay | Logic Delay |  Net Delay | Clock Skew | Slack | Clock Uncertainty | Clock Relationship | Clock Delay Group | Logic Levels | Routes |                                                                 Logical Path                                                                 | Start Point Clock | End Point Clock | DSP Block |  RAM Registers | IO Crossings | SLR Crossings | PBlocks | High Fanout | Dont Touch | Mark Debug | Start Point Pin Primitive | End Point Pin Primitive |      Start Point Pin      |        End Point Pin        |
++----------+-------------+------------+-------------+------------+------------+-------+-------------------+--------------------+-------------------+--------------+--------+----------------------------------------------------------------------------------------------------------------------------------------------+-------------------+-----------------+-----------+----------------+--------------+---------------+---------+-------------+------------+------------+---------------------------+-------------------------+---------------------------+-----------------------------+
+| Path #1  | 4.875       | 4.783      | 3.020(64%)  | 1.763(36%) | -0.026     | 0.045 | 0.035             | Timed              | Same Clock        | 8            | NA     | RAMB36E2/CLKARDCLK-(4)-LUT4-(1)-DSP_A_B_DATA-(1)-DSP_PREADD_DATA-DSP_MULTIPLIER-DSP_M_DATA-DSP_ALU-DSP_OUTPUT-DSP_ALU-DSP_OUTPUT/ALU_OUT[0]  | clk               | clk             | Seq       | DO_REG(0)-None | 0            | 0             | 0       | 4           | 0          | 0          | RAMB36E2/CLKARDCLK        | DSP_OUTPUT/ALU_OUT[0]   | rd_word_q_reg_0/CLKARDCLK | DSP_OUTPUT_INST/ALU_OUT[0]  |
+| Path #2  | 4.875       | 4.783      | 3.020(64%)  | 1.763(36%) | -0.026     | 0.045 | 0.035             | Timed              | Same Clock        | 8            | NA     | RAMB36E2/CLKARDCLK-(4)-LUT4-(1)-DSP_A_B_DATA-(1)-DSP_PREADD_DATA-DSP_MULTIPLIER-DSP_M_DATA-DSP_ALU-DSP_OUTPUT-DSP_ALU-DSP_OUTPUT/ALU_OUT[10] | clk               | clk             | Seq       | DO_REG(0)-None | 0            | 0             | 0       | 4           | 0          | 0          | RAMB36E2/CLKARDCLK        | DSP_OUTPUT/ALU_OUT[10]  | rd_word_q_reg_0/CLKARDCLK | DSP_OUTPUT_INST/ALU_OUT[10] |
+| Path #3  | 4.875       | 4.783      | 3.020(64%)  | 1.763(36%) | -0.026     | 0.045 | 0.035             | Timed              | Same Clock        | 8            | NA     | RAMB36E2/CLKARDCLK-(4)-LUT4-(1)-DSP_A_B_DATA-(1)-DSP_PREADD_DATA-DSP_MULTIPLIER-DSP_M_DATA-DSP_ALU-DSP_OUTPUT-DSP_ALU-DSP_OUTPUT/ALU_OUT[11] | clk               | clk             | Seq       | DO_REG(0)-None | 0            | 0             | 0       | 4           | 0          | 0          | RAMB36E2/CLKARDCLK        | DSP_OUTPUT/ALU_OUT[11]  | rd_word_q_reg_0/CLKARDCLK | DSP_OUTPUT_INST/ALU_OUT[11] |
+| Path #4  | 4.875       | 4.783      | 3.020(64%)  | 1.763(36%) | -0.026     | 0.045 | 0.035             | Timed              | Same Clock        | 8            | NA     | RAMB36E2/CLKARDCLK-(4)-LUT4-(1)-DSP_A_B_DATA-(1)-DSP_PREADD_DATA-DSP_MULTIPLIER-DSP_M_DATA-DSP_ALU-DSP_OUTPUT-DSP_ALU-DSP_OUTPUT/ALU_OUT[12] | clk               | clk             | Seq       | DO_REG(0)-None | 0            | 0             | 0       | 4           | 0          | 0          | RAMB36E2/CLKARDCLK        | DSP_OUTPUT/ALU_OUT[12]  | rd_word_q_reg_0/CLKARDCLK | DSP_OUTPUT_INST/ALU_OUT[12] |
+| Path #5  | 4.875       | 4.783      | 3.020(64%)  | 1.763(36%) | -0.026     | 0.045 | 0.035             | Timed              | Same Clock        | 8            | NA     | RAMB36E2/CLKARDCLK-(4)-LUT4-(1)-DSP_A_B_DATA-(1)-DSP_PREADD_DATA-DSP_MULTIPLIER-DSP_M_DATA-DSP_ALU-DSP_OUTPUT-DSP_ALU-DSP_OUTPUT/ALU_OUT[13] | clk               | clk             | Seq       | DO_REG(0)-None | 0            | 0             | 0       | 4           | 0          | 0          | RAMB36E2/CLKARDCLK        | DSP_OUTPUT/ALU_OUT[13]  | rd_word_q_reg_0/CLKARDCLK | DSP_OUTPUT_INST/ALU_OUT[13] |
+| Path #6  | 4.875       | 4.783      | 3.020(64%)  | 1.763(36%) | -0.026     | 0.045 | 0.035             | Timed              | Same Clock        | 8            | NA     | RAMB36E2/CLKARDCLK-(4)-LUT4-(1)-DSP_A_B_DATA-(1)-DSP_PREADD_DATA-DSP_MULTIPLIER-DSP_M_DATA-DSP_ALU-DSP_OUTPUT-DSP_ALU-DSP_OUTPUT/ALU_OUT[14] | clk               | clk             | Seq       | DO_REG(0)-None | 0            | 0             | 0       | 4           | 0          | 0          | RAMB36E2/CLKARDCLK        | DSP_OUTPUT/ALU_OUT[14]  | rd_word_q_reg_0/CLKARDCLK | DSP_OUTPUT_INST/ALU_OUT[14] |
+| Path #7  | 4.875       | 4.783      | 3.020(64%)  | 1.763(36%) | -0.026     | 0.045 | 0.035             | Timed              | Same Clock        | 8            | NA     | RAMB36E2/CLKARDCLK-(4)-LUT4-(1)-DSP_A_B_DATA-(1)-DSP_PREADD_DATA-DSP_MULTIPLIER-DSP_M_DATA-DSP_ALU-DSP_OUTPUT-DSP_ALU-DSP_OUTPUT/ALU_OUT[15] | clk               | clk             | Seq       | DO_REG(0)-None | 0            | 0             | 0       | 4           | 0          | 0          | RAMB36E2/CLKARDCLK        | DSP_OUTPUT/ALU_OUT[15]  | rd_word_q_reg_0/CLKARDCLK | DSP_OUTPUT_INST/ALU_OUT[15] |
+| Path #8  | 4.875       | 4.783      | 3.020(64%)  | 1.763(36%) | -0.026     | 0.045 | 0.035             | Timed              | Same Clock        | 8            | NA     | RAMB36E2/CLKARDCLK-(4)-LUT4-(1)-DSP_A_B_DATA-(1)-DSP_PREADD_DATA-DSP_MULTIPLIER-DSP_M_DATA-DSP_ALU-DSP_OUTPUT-DSP_ALU-DSP_OUTPUT/ALU_OUT[16] | clk               | clk             | Seq       | DO_REG(0)-None | 0            | 0             | 0       | 4           | 0          | 0          | RAMB36E2/CLKARDCLK        | DSP_OUTPUT/ALU_OUT[16]  | rd_word_q_reg_0/CLKARDCLK | DSP_OUTPUT_INST/ALU_OUT[16] |
+| Path #9  | 4.875       | 4.783      | 3.020(64%)  | 1.763(36%) | -0.026     | 0.045 | 0.035             | Timed              | Same Clock        | 8            | NA     | RAMB36E2/CLKARDCLK-(4)-LUT4-(1)-DSP_A_B_DATA-(1)-DSP_PREADD_DATA-DSP_MULTIPLIER-DSP_M_DATA-DSP_ALU-DSP_OUTPUT-DSP_ALU-DSP_OUTPUT/ALU_OUT[17] | clk               | clk             | Seq       | DO_REG(0)-None | 0            | 0             | 0       | 4           | 0          | 0          | RAMB36E2/CLKARDCLK        | DSP_OUTPUT/ALU_OUT[17]  | rd_word_q_reg_0/CLKARDCLK | DSP_OUTPUT_INST/ALU_OUT[17] |
+| Path #10 | 4.875       | 4.783      | 3.020(64%)  | 1.763(36%) | -0.026     | 0.045 | 0.035             | Timed              | Same Clock        | 8            | NA     | RAMB36E2/CLKARDCLK-(4)-LUT4-(1)-DSP_A_B_DATA-(1)-DSP_PREADD_DATA-DSP_MULTIPLIER-DSP_M_DATA-DSP_ALU-DSP_OUTPUT-DSP_ALU-DSP_OUTPUT/ALU_OUT[18] | clk               | clk             | Seq       | DO_REG(0)-None | 0            | 0             | 0       | 4           | 0          | 0          | RAMB36E2/CLKARDCLK        | DSP_OUTPUT/ALU_OUT[18]  | rd_word_q_reg_0/CLKARDCLK | DSP_OUTPUT_INST/ALU_OUT[18] |
++----------+-------------+------------+-------------+------------+------------+-------+-------------------+--------------------+-------------------+--------------+--------+----------------------------------------------------------------------------------------------------------------------------------------------+-------------------+-----------------+-----------+----------------+--------------+---------------+---------+-------------+------------+------------+---------------------------+-------------------------+---------------------------+-----------------------------+
+* Bounding box calculated as % of dimensions for the target device (2815, 867)
+
+
+2. Logic Level Distribution
+---------------------------
+
++-----------------+-------------+----+---+----+----+-----+----+----+----+----+
+| End Point Clock | Requirement |  1 | 4 |  5 |  7 |  8  |  9 | 10 | 11 | 12 |
++-----------------+-------------+----+---+----+----+-----+----+----+----+----+
+| clk             | 4.875ns     | 10 | 9 | 31 | 67 | 804 | 23 | 50 |  1 |  5 |
++-----------------+-------------+----+---+----+----+-----+----+----+----+----+
+* Columns represent the logic levels per end point clock
+** Distribution is for top worst 1000 paths
+
+

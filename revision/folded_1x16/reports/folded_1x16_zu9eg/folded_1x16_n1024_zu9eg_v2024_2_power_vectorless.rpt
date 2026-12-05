@@ -1,0 +1,217 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version     : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
+| Date             : Tue Dec  1 12:26:12 2026
+| Host             : build-host running 64-bit major release  (build 9200)
+| Command          : report_power -file folded_1x16_n1024_zu9eg_v2024_2_power_vectorless.rpt
+| Design           : ntt46_zero_pad_p520_n1024_1x16_folded_local_core
+| Device           : xczu9eg-ffvb1156-2-e
+| Design State     : routed
+| Grade            : extended
+| Process          : typical
+| Characterization : Production
+-------------------------------------------------------------------------------------------------------------------------------------------------
+
+Power Report
+
+Table of Contents
+-----------------
+1. Summary
+1.1 On-Chip Components
+1.2 Power Supply Summary
+1.3 Confidence Level
+2. Settings
+2.1 Environment
+2.2 Clock Constraints
+3. Detailed Reports
+3.1 By Hierarchy
+
+1. Summary
+----------
+
++--------------------------+--------------+
+| Total On-Chip Power (W)  | 2.843        |
+| Design Power Budget (W)  | Unspecified* |
+| Power Budget Margin (W)  | NA           |
+| Dynamic (W)              | 2.210        |
+| Device Static (W)        | 0.633        |
+| Effective TJA (C/W)      | 1.0          |
+| Max Ambient (C)          | 97.2         |
+| Junction Temperature (C) | 27.8         |
+| Confidence Level         | Low          |
+| Setting File             | ---          |
+| Simulation Activity File | ---          |
+| Design Nets Matched      | NA           |
++--------------------------+--------------+
+* Specify Design Power Budget using, set_operating_conditions -design_power_budget <value in Watts>
+
+
+1.1 On-Chip Components
+----------------------
+
++--------------------------+-----------+----------+-----------+-----------------+
+| On-Chip                  | Power (W) | Used     | Available | Utilization (%) |
++--------------------------+-----------+----------+-----------+-----------------+
+| Clocks                   |     0.222 |        3 |       --- |             --- |
+| CLB Logic                |     0.731 |    92709 |       --- |             --- |
+|   LUT as Logic           |     0.509 |    45658 |    274080 |           16.66 |
+|   LUT as Shift Register  |     0.092 |     3062 |    144000 |            2.13 |
+|   CARRY8                 |     0.058 |     3241 |     34260 |            9.46 |
+|   LUT as Distributed RAM |     0.045 |     3584 |    144000 |            2.49 |
+|   Register               |     0.027 |    25119 |    548160 |            4.58 |
+|   BUFG                   |    <0.001 |        1 |        32 |            3.13 |
+|   Others                 |     0.000 |      412 |       --- |             --- |
+|   F7/F8 Muxes            |     0.000 |      153 |    274080 |            0.06 |
+| Signals                  |     0.772 |    92756 |       --- |             --- |
+| Block RAM                |     0.243 |      186 |       912 |           20.39 |
+| DSPs                     |     0.074 |      146 |      2520 |            5.79 |
+| I/O                      |     0.166 |      110 |       328 |           33.54 |
+| Static Power             |     0.633 |          |           |                 |
+| Total                    |     2.843 |          |           |                 |
++--------------------------+-----------+----------+-----------+-----------------+
+
+
+1.2 Power Supply Summary
+------------------------
+
++-----------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
+| Source          | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
++-----------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
+| Vccint          |       0.850 |     2.577 |       2.382 |      0.195 |       NA    | Unspecified | NA         |
+| Vccint_io       |       0.850 |     0.043 |       0.008 |      0.036 |       NA    | Unspecified | NA         |
+| Vccbram         |       0.850 |     0.026 |       0.023 |      0.003 |       NA    | Unspecified | NA         |
+| Vccaux          |       1.800 |     0.194 |       0.000 |      0.194 |       NA    | Unspecified | NA         |
+| Vccaux_io       |       1.800 |     0.058 |       0.026 |      0.033 |       NA    | Unspecified | NA         |
+| Vcco33          |       3.300 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco25          |       2.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco18          |       1.800 |     0.063 |       0.063 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco15          |       1.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco135         |       1.350 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco12          |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco10          |       1.000 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vccadc          |       1.800 |     0.008 |       0.000 |      0.008 |       NA    | Unspecified | NA         |
+| VCC_PSINTFP     |       0.850 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| VCC_PSINTLP     |       0.850 |     0.005 |       0.000 |      0.005 |       NA    | Unspecified | NA         |
+| VPS_MGTRAVCC    |       0.850 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| VCC_PSINTFP_DDR |       0.850 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| VCC_PSPLL       |       1.200 |     0.002 |       0.000 |      0.002 |       NA    | Unspecified | NA         |
+| VPS_MGTRAVTT    |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| VCCO_PSDDR_504  |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| VCC_PSAUX       |       1.800 |     0.002 |       0.000 |      0.002 |       NA    | Unspecified | NA         |
+| VCC_PSBATT      |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| VCC_PSDDR_PLL   |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| VCCO_PSIO0_500  |       3.300 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| VCCO_PSIO1_501  |       3.300 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| VCCO_PSIO2_502  |       3.300 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| VCCO_PSIO3_503  |       3.300 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| VCC_PSADC       |       1.800 |     0.002 |       0.000 |      0.002 |       NA    | Unspecified | NA         |
+| MGTAVcc         |       0.900 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| MGTAVtt         |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| MGTVccaux       |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
++-----------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
+
+
+1.3 Confidence Level
+--------------------
+
++-----------------------------+------------+--------------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+| User Input Data             | Confidence | Details                                                | Action                                                                                                     |
++-----------------------------+------------+--------------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+| Design implementation state | High       | Design is routed                                       |                                                                                                            |
+| Clock nodes activity        | High       | User specified more than 95% of clocks                 |                                                                                                            |
+| I/O nodes activity          | Low        | More than 75% of inputs are missing user specification | Provide missing input activity with simulation results or by editing the "By Resource Type -> I/Os" view   |
+| Internal nodes activity     | Medium     | User specified less than 25% of internal nodes         | Provide missing internal nodes activity with simulation results or by editing the "By Resource Type" views |
+| Device models               | High       | Device models are Production                           |                                                                                                            |
+|                             |            |                                                        |                                                                                                            |
+| Overall confidence level    | Low        |                                                        |                                                                                                            |
++-----------------------------+------------+--------------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+
+
+2. Settings
+-----------
+
+2.1 Environment
+---------------
+
++-----------------------+--------------------------+
+| Ambient Temp (C)      | 25.0                     |
+| ThetaJA (C/W)         | 1.0                      |
+| Airflow (LFM)         | 250                      |
+| Heat Sink             | medium (Medium Profile)  |
+| ThetaSA (C/W)         | 1.5                      |
+| Board Selection       | medium (10"x10")         |
+| # of Board Layers     | 12to15 (12 to 15 Layers) |
+| Board Temperature (C) | 25.0                     |
++-----------------------+--------------------------+
+
+
+2.2 Clock Constraints
+---------------------
+
++-------+--------+-----------------+
+| Clock | Domain | Constraint (ns) |
++-------+--------+-----------------+
+| clk   | clk    |             4.1 |
++-------+--------+-----------------+
+
+
+3. Detailed Reports
+-------------------
+
+3.1 By Hierarchy
+----------------
+
++--------------------------------------------------+-----------+
+| Name                                             | Power (W) |
++--------------------------------------------------+-----------+
+| ntt46_zero_pad_p520_n1024_1x16_folded_local_core |     2.210 |
+|   g_input_store[0].u_h_store                     |     0.017 |
+|   g_input_store[0].u_x_store                     |     0.017 |
+|   g_input_store[1].u_h_store                     |     0.017 |
+|   g_input_store[1].u_x_store                     |     0.017 |
+|   g_input_store[2].u_h_store                     |     0.018 |
+|   g_input_store[2].u_x_store                     |     0.018 |
+|   g_input_store[3].u_h_store                     |     0.034 |
+|   g_input_store[3].u_x_store                     |     0.017 |
+|   g_result_store[0].u_result_store               |     0.004 |
+|   g_result_store[1].u_result_store               |     0.004 |
+|   g_result_store[2].u_result_store               |     0.004 |
+|   g_result_store[3].u_result_store               |     0.005 |
+|   preload_idx_IBUF[2]_inst                       |     0.004 |
+|   preload_idx_IBUF[3]_inst                       |     0.004 |
+|   preload_idx_IBUF[4]_inst                       |     0.001 |
+|   preload_idx_IBUF[5]_inst                       |     0.001 |
+|   preload_idx_IBUF[6]_inst                       |     0.001 |
+|   preload_idx_IBUF[7]_inst                       |     0.001 |
+|   u_read_scale                                   |     0.015 |
+|     u_mul                                        |     0.015 |
+|   u_tile                                         |     1.821 |
+|     u_acc_spec_store                             |     0.036 |
+|     u_bidir16                                    |     1.444 |
+|       u_step                                     |     1.266 |
+|       u_store0                                   |     0.079 |
+|       u_store1                                   |     0.058 |
+|       u_writer                                   |     0.022 |
+|     u_h_spec_store                               |     0.032 |
+|     u_mac                                        |     0.239 |
+|       g_mul[0].u_mul                             |     0.014 |
+|       g_mul[10].u_mul                            |     0.014 |
+|       g_mul[11].u_mul                            |     0.013 |
+|       g_mul[12].u_mul                            |     0.013 |
+|       g_mul[13].u_mul                            |     0.013 |
+|       g_mul[14].u_mul                            |     0.014 |
+|       g_mul[15].u_mul                            |     0.013 |
+|       g_mul[1].u_mul                             |     0.015 |
+|       g_mul[2].u_mul                             |     0.014 |
+|       g_mul[3].u_mul                             |     0.015 |
+|       g_mul[4].u_mul                             |     0.015 |
+|       g_mul[5].u_mul                             |     0.014 |
+|       g_mul[6].u_mul                             |     0.017 |
+|       g_mul[7].u_mul                             |     0.014 |
+|       g_mul[8].u_mul                             |     0.014 |
+|       g_mul[9].u_mul                             |     0.014 |
+|     u_x_spec_store                               |     0.032 |
+|   y_read_idx_IBUF[4]_inst                        |     0.001 |
++--------------------------------------------------+-----------+
+
+

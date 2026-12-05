@@ -1,0 +1,24 @@
+{
+  "top": "ntt46_fact_int4_tiling_accum_wrapper",
+  "part": "xczu9eg-ffvb1156-2-e",
+  "vivado_version": "2024.2",
+  "init_period_ns": "4.125",
+  "signed_period_ns": "4.125",
+  "route_errors": "0",
+  "wns_ns": "0.020",
+  "whs_ns": "0.009",
+  "util": {
+    "clb_luts": 90516,
+    "lut_as_logic": 86112,
+    "lut_as_mem": 4404,
+    "clb_regs": 84905,
+    "clb_tiles": 17178,
+    "bram_tiles": 281.5,
+    "dsp": 324
+  },
+  "power": {
+    "total_w": 5.772,
+    "dynamic_w": 5.12,
+    "static_w": 0.652
+  }
+}

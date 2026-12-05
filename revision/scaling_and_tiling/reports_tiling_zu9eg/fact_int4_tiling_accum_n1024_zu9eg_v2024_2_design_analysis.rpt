@@ -1,0 +1,50 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
+| Date         : Tue Dec  1 22:54:30 2026
+| Host         : build-host running 64-bit major release  (build 9200)
+| Command      : report_design_analysis -timing -logic_level_distribution -max_paths 10 -file fact_int4_tiling_accum_n1024_zu9eg_v2024_2_design_analysis.rpt
+| Design       : ntt46_fact_int4_tiling_accum_wrapper
+| Device       : xczu9eg
+| Design State : Routed
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Report Design Analysis
+
+Table of Contents
+-----------------
+1. Setup Path Characteristics 1-10
+2. Logic Level Distribution
+
+1. Setup Path Characteristics 1-10
+----------------------------------
+
++----------+-------------+------------+-------------+------------+------------+-------+-------------------+--------------------+-------------------+--------------+--------+----------------------------------------------------------------------------------------------+-------------------+-----------------+-----------+---------------+--------------+---------------+---------+-------------+------------+------------+---------------------------+-------------------------+----------------------------+---------------------------------------------------+
+|   Paths  | Requirement | Path Delay | Logic Delay |  Net Delay | Clock Skew | Slack | Clock Uncertainty | Clock Relationship | Clock Delay Group | Logic Levels | Routes |                                         Logical Path                                         | Start Point Clock | End Point Clock | DSP Block | RAM Registers | IO Crossings | SLR Crossings | PBlocks | High Fanout | Dont Touch | Mark Debug | Start Point Pin Primitive | End Point Pin Primitive |       Start Point Pin      |                   End Point Pin                   |
++----------+-------------+------------+-------------+------------+------------+-------+-------------------+--------------------+-------------------+--------------+--------+----------------------------------------------------------------------------------------------+-------------------+-----------------+-----------+---------------+--------------+---------------+---------+-------------+------------+------------+---------------------------+-------------------------+----------------------------+---------------------------------------------------+
+| Path #1  | 4.125       | 3.782      | 0.227(7%)   | 3.555(93%) | -0.226     | 0.020 | 0.035             | Timed              | Same Clock        | 1            | NA     | FDRE/C-(12)-LUT6-(2432)-FDRE/CE                                                              | clk               | clk             | None      | None-None     | 0            | 0             | 0       | 2432        | 0          | 0          | FDRE/C                    | FDRE/CE                 | slot_write_slot_q_reg[1]/C | slot_plus_y0_q_reg[2][2][8][14]/CE                |
+| Path #2  | 4.125       | 3.782      | 0.227(7%)   | 3.555(93%) | -0.226     | 0.020 | 0.035             | Timed              | Same Clock        | 1            | NA     | FDRE/C-(12)-LUT6-(2432)-FDRE/CE                                                              | clk               | clk             | None      | None-None     | 0            | 0             | 0       | 2432        | 0          | 0          | FDRE/C                    | FDRE/CE                 | slot_write_slot_q_reg[1]/C | slot_plus_y1_q_reg[2][2][8][14]/CE                |
+| Path #3  | 4.125       | 3.782      | 0.227(7%)   | 3.555(93%) | -0.226     | 0.020 | 0.035             | Timed              | Same Clock        | 1            | NA     | FDRE/C-(12)-LUT6-(2432)-FDRE/CE                                                              | clk               | clk             | None      | None-None     | 0            | 0             | 0       | 2432        | 0          | 0          | FDRE/C                    | FDRE/CE                 | slot_write_slot_q_reg[1]/C | slot_plus_y3_q_reg[2][2][3][14]/CE                |
+| Path #4  | 4.125       | 3.761      | 0.111(3%)   | 3.650(97%) | -0.221     | 0.033 | 0.035             | Timed              | Same Clock        | 1            | NA     | FDRE/C-(42)-LUT2-(1171)-FDRE/R                                                               | clk               | clk             | None      | None-None     | 0            | 0             | 0       | 1171        | 0          | 0          | FDRE/C                    | FDRE/R                  | writer_sel_valid_q_reg/C   | wr_pipe_plus_data_q_reg[11][2][6]/R               |
+| Path #5  | 4.125       | 3.683      | 0.231(7%)   | 3.452(93%) | -0.312     | 0.034 | 0.035             | Timed              | Same Clock        | 1            | NA     | FDRE/C-(12)-LUT6-(1377)-FDRE/CE                                                              | clk               | clk             | None      | None-None     | 0            | 0             | 0       | 1377        | 0          | 0          | FDRE/C                    | FDRE/CE                 | slot_write_off_q_reg[1]/C  | slot_plus_y0_q_reg[1][1][14][13]/CE               |
+| Path #6  | 4.125       | 3.683      | 0.231(7%)   | 3.452(93%) | -0.312     | 0.034 | 0.035             | Timed              | Same Clock        | 1            | NA     | FDRE/C-(12)-LUT6-(1377)-FDRE/CE                                                              | clk               | clk             | None      | None-None     | 0            | 0             | 0       | 1377        | 0          | 0          | FDRE/C                    | FDRE/CE                 | slot_write_off_q_reg[1]/C  | slot_plus_y1_q_reg[1][1][14][13]/CE               |
+| Path #7  | 4.125       | 3.528      | 0.841(24%)  | 2.687(76%) | -0.185     | 0.034 | 0.035             | Timed              | Same Clock        | 7            | NA     | FDRE/C-(9)-LUT6-(1)-MUXF7-LUT5-(11)-LUT2-(17)-LUT3-(6)-LUT4-(103)-LUT3-(41)-RAMB18E2/ENARDEN | clk               | clk             | None      | None-None     | 0            | 0             | 0       | 103         | 0          | 0          | FDRE/C                    | RAMB18E2/ENARDEN        | issue_count_q_reg[4][0]/C  | g_word_slots.g_bank[12].g_block.mem_reg_0/ENARDEN |
+| Path #8  | 4.125       | 3.682      | 0.231(7%)   | 3.451(93%) | -0.311     | 0.036 | 0.035             | Timed              | Same Clock        | 1            | NA     | FDRE/C-(12)-LUT6-(1377)-FDRE/CE                                                              | clk               | clk             | None      | None-None     | 0            | 0             | 0       | 1377        | 0          | 0          | FDRE/C                    | FDRE/CE                 | slot_write_off_q_reg[1]/C  | slot_plus_y0_q_reg[1][1][14][6]/CE                |
+| Path #9  | 4.125       | 3.682      | 0.231(7%)   | 3.451(93%) | -0.311     | 0.036 | 0.035             | Timed              | Same Clock        | 1            | NA     | FDRE/C-(12)-LUT6-(1377)-FDRE/CE                                                              | clk               | clk             | None      | None-None     | 0            | 0             | 0       | 1377        | 0          | 0          | FDRE/C                    | FDRE/CE                 | slot_write_off_q_reg[1]/C  | slot_plus_y1_q_reg[1][1][14][6]/CE                |
+| Path #10 | 4.125       | 4.039      | 1.053(27%)  | 2.986(73%) | 0.047      | 0.036 | 0.035             | Timed              | Same Clock        | 8            | NA     | FDRE/C-(7)-LUT5-(4)-CARRY8-(3)-LUT1-(1)-CARRY8-CARRY8-LUT3-(1)-LUT5-(2)-LUT3-(2)-SRL16E/D    | clk               | clk             | None      | None-None     | 0            | 0             | 0       | 7           | 0          | 0          | FDRE/C                    | SRL16E/D                | x0_q_reg[10][8]/C          | side_d02_q_reg[1][17]_srl2/D                      |
++----------+-------------+------------+-------------+------------+------------+-------+-------------------+--------------------+-------------------+--------------+--------+----------------------------------------------------------------------------------------------+-------------------+-----------------+-----------+---------------+--------------+---------------+---------+-------------+------------+------------+---------------------------+-------------------------+----------------------------+---------------------------------------------------+
+* Bounding box calculated as % of dimensions for the target device (2815, 867)
+
+
+2. Logic Level Distribution
+---------------------------
+
++-----------------+-------------+-----+---+---+---+---+---+----+-----+----+----+----+----+
+| End Point Clock | Requirement |  1  | 2 | 3 | 4 | 5 | 6 |  7 |  8  |  9 | 10 | 11 | 12 |
++-----------------+-------------+-----+---+---+---+---+---+----+-----+----+----+----+----+
+| clk             | 4.125ns     | 280 | 2 | 1 | 5 | 5 | 9 | 20 | 558 | 42 | 34 | 25 | 19 |
++-----------------+-------------+-----+---+---+---+---+---+----+-----+----+----+----+----+
+* Columns represent the logic levels per end point clock
+** Distribution is for top worst 1000 paths
+
+

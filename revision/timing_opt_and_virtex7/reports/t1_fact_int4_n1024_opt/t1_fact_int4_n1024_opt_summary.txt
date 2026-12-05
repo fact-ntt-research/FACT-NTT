@@ -1,0 +1,9 @@
+top=ntt46_fact_lean_ip_unified_axi_lite_core
+part=xczu9eg-ffvb1156-2-e
+vivado_version=2024.2
+over_period_ns=3.850
+signed_period_ns=4.125
+route_directive=NoTimingRelaxation
+route_errors=0
+wns_ns=0.316
+whs_ns=0.006

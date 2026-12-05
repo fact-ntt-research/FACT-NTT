@@ -1,0 +1,41 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
+| Date         : Wed Dec  2 03:28:06 2026
+| Host         : build-host running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -hierarchical_depth 4 -file v7_fact_int4_n1024_util_hier.rpt
+| Design       : ntt46_fact_lean_ip_unified_axi_lite_core
+| Device       : xc7vx690tffg1761-2
+| Speed File   : -2
+| Design State : Physopt postRoute
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++----------------------------------------------+------------------------------------------------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+|                   Instance                   |                                 Module                                 | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | DSP Blocks |
++----------------------------------------------+------------------------------------------------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+| ntt46_fact_lean_ip_unified_axi_lite_core     |                                                                  (top) |      93776 |      88909 |    3254 | 1613 | 84723 |     20 |    515 |        323 |
+|   (ntt46_fact_lean_ip_unified_axi_lite_core) |                                                                  (top) |          0 |          0 |       0 |    0 |     0 |      0 |      0 |          0 |
+|   g_int4.u_precision_core                    |                       ntt46_p520_ntt46_fact_lean_ip_int4_axi_lite_core |      93776 |      88909 |    3254 | 1613 | 84723 |     20 |    515 |        323 |
+|     (g_int4.u_precision_core)                |                       ntt46_p520_ntt46_fact_lean_ip_int4_axi_lite_core |         28 |         28 |       0 |    0 |    80 |      0 |      0 |          0 |
+|     u_core                                   |                          ntt46_p520_ntt46_fact_lean_ip_int4_local_core |      93749 |      88882 |    3254 | 1613 | 84643 |     20 |    515 |        323 |
+|       (u_core)                               |                          ntt46_p520_ntt46_fact_lean_ip_int4_local_core |       2794 |       1146 |    1622 |   26 |   307 |      0 |      0 |          1 |
+|       u_h_stage0_even                        |            ntt46_p520_ntt46_zest_slot16_store_sameaddr__parameterized2 |        505 |        505 |       0 |    0 |     0 |      0 |     32 |          0 |
+|       u_h_stage0_odd                         |          ntt46_p520_ntt46_zest_slot16_store_sameaddr__parameterized2_0 |        638 |        638 |       0 |    0 |     0 |      0 |     32 |          0 |
+|       u_preload_twist_mul                    |                      ntt46_p520_ntt46_mrec_modmul_pipe__parameterized0 |       1172 |       1172 |       0 |    0 |    85 |      0 |      0 |          2 |
+|       u_prod                                 |                                  ntt46_p520_ntt46_fact_top_prod_load16 |      87476 |      84257 |    1632 | 1587 | 84251 |     20 |    387 |        320 |
+|         u_core                               | ntt46_p520_ntt46_fact_runtime_shared_pair_product16_streamed_bram_r512 |      87476 |      84257 |    1632 | 1587 | 84251 |     20 |    387 |        320 |
+|       u_x_stage0_even                        |            ntt46_p520_ntt46_zest_slot16_store_sameaddr__parameterized1 |        618 |        618 |       0 |    0 |     0 |      0 |     32 |          0 |
+|       u_x_stage0_odd                         |          ntt46_p520_ntt46_zest_slot16_store_sameaddr__parameterized1_1 |        610 |        610 |       0 |    0 |     0 |      0 |     32 |          0 |
++----------------------------------------------+------------------------------------------------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

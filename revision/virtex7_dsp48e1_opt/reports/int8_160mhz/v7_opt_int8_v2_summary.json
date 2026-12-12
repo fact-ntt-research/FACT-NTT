@@ -1,0 +1,9 @@
+{
+  "t_min_ns": 6.0950,
+  "f_max_mhz": 164.07,
+  "route_errors": 0,
+  "best_clean_mhz": 160.0,
+  "best_clean_period_ns": 6.250,
+  "best_clean_wns_ns": 0.1550,
+  "best_clean_whs_ns": 0.0530
+}

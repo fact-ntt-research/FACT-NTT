@@ -1,0 +1,47 @@
+
+****** xsim v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Fri Dec 11 07:48:38 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/sim_p8_final/xsim_script.tcl
+# xsim {sim_p8_final} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+MATRIX_CASE prec=8 N=1024 cin=1 cout=1 bp=0 full_tx=403 sum_wall=332 sum_core=316 post_accum=0 slots=1024 mismatches=0
+MATRIX_CASE prec=8 N=1024 cin=1 cout=2 bp=0 full_tx=755 sum_wall=684 sum_core=616 post_accum=0 slots=2048 mismatches=0
+MATRIX_CASE prec=8 N=1024 cin=1 cout=4 bp=0 full_tx=1439 sum_wall=1368 sum_core=1232 post_accum=0 slots=4096 mismatches=0
+MATRIX_CASE prec=8 N=1024 cin=1 cout=8 bp=0 full_tx=2880 sum_wall=2736 sum_core=2464 post_accum=0 slots=8192 mismatches=0
+MATRIX_CASE prec=8 N=1024 cin=1 cout=16 bp=0 full_tx=5762 sum_wall=5472 sum_core=4928 post_accum=0 slots=16384 mismatches=0
+MATRIX_CASE prec=8 N=1024 cin=2 cout=1 bp=0 full_tx=656 sum_wall=553 sum_core=515 post_accum=0 slots=1024 mismatches=0
+MATRIX_CASE prec=8 N=1024 cin=2 cout=2 bp=0 full_tx=1209 sum_wall=1106 sum_core=1030 post_accum=0 slots=2048 mismatches=0
+MATRIX_CASE prec=8 N=1024 cin=2 cout=4 bp=0 full_tx=2315 sum_wall=2212 sum_core=2060 post_accum=0 slots=4096 mismatches=0
+MATRIX_CASE prec=8 N=1024 cin=2 cout=8 bp=0 full_tx=4632 sum_wall=4424 sum_core=4120 post_accum=0 slots=8192 mismatches=0
+MATRIX_CASE prec=8 N=1024 cin=2 cout=16 bp=0 full_tx=9266 sum_wall=8848 sum_core=8240 post_accum=0 slots=16384 mismatches=0
+MATRIX_CASE prec=8 N=1024 cin=4 cout=1 bp=0 full_tx=1160 sum_wall=993 sum_core=911 post_accum=0 slots=1024 mismatches=0
+MATRIX_CASE prec=8 N=1024 cin=4 cout=2 bp=0 full_tx=2153 sum_wall=1986 sum_core=1822 post_accum=0 slots=2048 mismatches=0
+MATRIX_CASE prec=8 N=1024 cin=4 cout=4 bp=0 full_tx=4139 sum_wall=3972 sum_core=3644 post_accum=0 slots=4096 mismatches=0
+MATRIX_CASE prec=8 N=1024 cin=4 cout=8 bp=0 full_tx=8280 sum_wall=7944 sum_core=7288 post_accum=0 slots=8192 mismatches=0
+MATRIX_CASE prec=8 N=1024 cin=4 cout=16 bp=0 full_tx=16562 sum_wall=15888 sum_core=14576 post_accum=0 slots=16384 mismatches=0
+MATRIX_CASE prec=8 N=1024 cin=8 cout=1 bp=0 full_tx=2325 sum_wall=1986 sum_core=1822 post_accum=34 slots=1024 mismatches=0
+MATRIX_CASE prec=8 N=1024 cin=8 cout=2 bp=0 full_tx=4311 sum_wall=3972 sum_core=3644 post_accum=34 slots=2048 mismatches=0
+MATRIX_CASE prec=8 N=1024 cin=8 cout=4 bp=0 full_tx=8283 sum_wall=7944 sum_core=7288 post_accum=34 slots=4096 mismatches=0
+MATRIX_CASE prec=8 N=1024 cin=8 cout=8 bp=0 full_tx=16568 sum_wall=15888 sum_core=14576 post_accum=68 slots=8192 mismatches=0
+MATRIX_CASE prec=8 N=1024 cin=8 cout=16 bp=0 full_tx=33138 sum_wall=31776 sum_core=29152 post_accum=136 slots=16384 mismatches=0
+MATRIX_CASE prec=8 N=1024 cin=16 cout=1 bp=0 full_tx=4651 sum_wall=3972 sum_core=3644 post_accum=102 slots=1024 mismatches=0
+MATRIX_CASE prec=8 N=1024 cin=16 cout=2 bp=0 full_tx=8623 sum_wall=7944 sum_core=7288 post_accum=102 slots=2048 mismatches=0
+MATRIX_CASE prec=8 N=1024 cin=16 cout=4 bp=0 full_tx=16567 sum_wall=15888 sum_core=14576 post_accum=102 slots=4096 mismatches=0
+MATRIX_CASE prec=8 N=1024 cin=16 cout=8 bp=0 full_tx=33136 sum_wall=31776 sum_core=29152 post_accum=204 slots=8192 mismatches=0
+MATRIX_CASE prec=8 N=1024 cin=16 cout=16 bp=0 full_tx=66274 sum_wall=63552 sum_core=58304 post_accum=408 slots=16384 mismatches=0
+MATRIX_CASE prec=8 N=1024 cin=1 cout=1 bp=1 full_tx=420 sum_wall=332 sum_core=316 post_accum=0 slots=1024 mismatches=0
+MATRIX_CASE prec=8 N=1024 cin=4 cout=4 bp=1 full_tx=4187 sum_wall=3972 sum_core=3644 post_accum=0 slots=4096 mismatches=0
+MATRIX_CASE prec=8 N=1024 cin=16 cout=16 bp=1 full_tx=67065 sum_wall=63552 sum_core=58304 post_accum=408 slots=16384 mismatches=0
+MATRIX_BUILD_PASS prec=8 N=1024 total_mismatches=0
+$finish called at time : 1309670 ns : File "./tb/tb_wide_tiled_matrix.sv" Line 221
+run: Time (s): cpu = 00:00:01 ; elapsed = 00:07:14 . Memory (MB): peak = 211.934 ; gain = 0.000
+exit
+INFO: xsimkernel Simulation Memory Usage: 43992 KB (Peak: 43992 KB), Simulation CPU Usage: 431734 ms
+INFO: [Common 17-206] Exiting xsim at Fri Dec 11 07:55:54 2026...

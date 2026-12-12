@@ -1,0 +1,70 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
+| Date         : Fri Dec 11 04:31:13 2026
+| Host         : <workstation> running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -hierarchical_depth 3 -file ./impl_int4_v2/utilization_hier.rpt
+| Design       : fact_wide_tiled_matrix
+| Device       : xc7vx690tffg1761-2
+| Speed File   : -2
+| Design State : Routed
+-----------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++-----------------------------------------------+------------------------------------------------------------------------+------------+------------+---------+------+--------+--------+--------+------------+
+|                    Instance                   |                                 Module                                 | Total LUTs | Logic LUTs | LUTRAMs | SRLs |   FFs  | RAMB36 | RAMB18 | DSP Blocks |
++-----------------------------------------------+------------------------------------------------------------------------+------------+------------+---------+------+--------+--------+--------+------------+
+| fact_wide_tiled_matrix                        |                                                                  (top) |     115116 |     107900 |    3264 | 3952 | 101376 |     34 |    516 |        224 |
+|   (fact_wide_tiled_matrix)                    |                                                                  (top) |       2700 |       2700 |       0 |    0 |   2494 |     14 |      1 |          0 |
+|   g_int4.u_p1                                 |                                        p520_fact_wide_tiled_local_core |     112419 |     105203 |    3264 | 3952 |  98882 |     20 |    515 |        224 |
+|     (g_int4.u_p1)                             |                                        p520_fact_wide_tiled_local_core |       4976 |       3084 |    1632 |  260 |   2384 |      0 |      0 |         32 |
+|     g_preload_twist[0].u_h_preload_twist_mul  |                                      ntt46_p520_ntt46_mrec_modmul_pipe |        179 |        179 |       0 |    0 |    121 |      0 |      0 |          1 |
+|     g_preload_twist[0].u_x_preload_twist_mul  |                                    ntt46_p520_ntt46_mrec_modmul_pipe_0 |        180 |        180 |       0 |    0 |    111 |      0 |      0 |          1 |
+|     g_preload_twist[10].u_h_preload_twist_mul |                                    ntt46_p520_ntt46_mrec_modmul_pipe_1 |        178 |        178 |       0 |    0 |    121 |      0 |      0 |          1 |
+|     g_preload_twist[10].u_x_preload_twist_mul |                                    ntt46_p520_ntt46_mrec_modmul_pipe_2 |        180 |        180 |       0 |    0 |    111 |      0 |      0 |          1 |
+|     g_preload_twist[11].u_h_preload_twist_mul |                                    ntt46_p520_ntt46_mrec_modmul_pipe_3 |        178 |        178 |       0 |    0 |    121 |      0 |      0 |          1 |
+|     g_preload_twist[11].u_x_preload_twist_mul |                                    ntt46_p520_ntt46_mrec_modmul_pipe_4 |        178 |        178 |       0 |    0 |    111 |      0 |      0 |          1 |
+|     g_preload_twist[12].u_h_preload_twist_mul |                                    ntt46_p520_ntt46_mrec_modmul_pipe_5 |        178 |        178 |       0 |    0 |    121 |      0 |      0 |          1 |
+|     g_preload_twist[12].u_x_preload_twist_mul |                                    ntt46_p520_ntt46_mrec_modmul_pipe_6 |        180 |        180 |       0 |    0 |    111 |      0 |      0 |          1 |
+|     g_preload_twist[13].u_h_preload_twist_mul |                                    ntt46_p520_ntt46_mrec_modmul_pipe_7 |        179 |        179 |       0 |    0 |    121 |      0 |      0 |          1 |
+|     g_preload_twist[13].u_x_preload_twist_mul |                                    ntt46_p520_ntt46_mrec_modmul_pipe_8 |        183 |        183 |       0 |    0 |    111 |      0 |      0 |          1 |
+|     g_preload_twist[14].u_h_preload_twist_mul |                                    ntt46_p520_ntt46_mrec_modmul_pipe_9 |        178 |        178 |       0 |    0 |    121 |      0 |      0 |          1 |
+|     g_preload_twist[14].u_x_preload_twist_mul |                                   ntt46_p520_ntt46_mrec_modmul_pipe_10 |        179 |        179 |       0 |    0 |    111 |      0 |      0 |          1 |
+|     g_preload_twist[15].u_h_preload_twist_mul |                                   ntt46_p520_ntt46_mrec_modmul_pipe_11 |        177 |        177 |       0 |    0 |    121 |      0 |      0 |          1 |
+|     g_preload_twist[15].u_x_preload_twist_mul |                                   ntt46_p520_ntt46_mrec_modmul_pipe_12 |        182 |        182 |       0 |    0 |    111 |      0 |      0 |          1 |
+|     g_preload_twist[1].u_h_preload_twist_mul  |                                   ntt46_p520_ntt46_mrec_modmul_pipe_13 |        176 |        176 |       0 |    0 |    121 |      0 |      0 |          1 |
+|     g_preload_twist[1].u_x_preload_twist_mul  |                                   ntt46_p520_ntt46_mrec_modmul_pipe_14 |        180 |        180 |       0 |    0 |    111 |      0 |      0 |          1 |
+|     g_preload_twist[2].u_h_preload_twist_mul  |                                   ntt46_p520_ntt46_mrec_modmul_pipe_15 |        177 |        177 |       0 |    0 |    121 |      0 |      0 |          1 |
+|     g_preload_twist[2].u_x_preload_twist_mul  |                                   ntt46_p520_ntt46_mrec_modmul_pipe_16 |        181 |        181 |       0 |    0 |    111 |      0 |      0 |          1 |
+|     g_preload_twist[3].u_h_preload_twist_mul  |                                   ntt46_p520_ntt46_mrec_modmul_pipe_17 |        177 |        177 |       0 |    0 |    121 |      0 |      0 |          1 |
+|     g_preload_twist[3].u_x_preload_twist_mul  |                                   ntt46_p520_ntt46_mrec_modmul_pipe_18 |        179 |        179 |       0 |    0 |    111 |      0 |      0 |          1 |
+|     g_preload_twist[4].u_h_preload_twist_mul  |                                   ntt46_p520_ntt46_mrec_modmul_pipe_19 |        176 |        176 |       0 |    0 |    121 |      0 |      0 |          1 |
+|     g_preload_twist[4].u_x_preload_twist_mul  |                                   ntt46_p520_ntt46_mrec_modmul_pipe_20 |        179 |        179 |       0 |    0 |    111 |      0 |      0 |          1 |
+|     g_preload_twist[5].u_h_preload_twist_mul  |                                   ntt46_p520_ntt46_mrec_modmul_pipe_21 |        176 |        176 |       0 |    0 |    121 |      0 |      0 |          1 |
+|     g_preload_twist[5].u_x_preload_twist_mul  |                                   ntt46_p520_ntt46_mrec_modmul_pipe_22 |        180 |        180 |       0 |    0 |    111 |      0 |      0 |          1 |
+|     g_preload_twist[6].u_h_preload_twist_mul  |                                   ntt46_p520_ntt46_mrec_modmul_pipe_23 |        176 |        176 |       0 |    0 |    121 |      0 |      0 |          1 |
+|     g_preload_twist[6].u_x_preload_twist_mul  |                                   ntt46_p520_ntt46_mrec_modmul_pipe_24 |        180 |        180 |       0 |    0 |    111 |      0 |      0 |          1 |
+|     g_preload_twist[7].u_h_preload_twist_mul  |                                   ntt46_p520_ntt46_mrec_modmul_pipe_25 |        176 |        176 |       0 |    0 |    121 |      0 |      0 |          1 |
+|     g_preload_twist[7].u_x_preload_twist_mul  |                                   ntt46_p520_ntt46_mrec_modmul_pipe_26 |        178 |        178 |       0 |    0 |    111 |      0 |      0 |          1 |
+|     g_preload_twist[8].u_h_preload_twist_mul  |                                   ntt46_p520_ntt46_mrec_modmul_pipe_27 |        177 |        177 |       0 |    0 |    121 |      0 |      0 |          1 |
+|     g_preload_twist[8].u_x_preload_twist_mul  |                                   ntt46_p520_ntt46_mrec_modmul_pipe_28 |        180 |        180 |       0 |    0 |    111 |      0 |      0 |          1 |
+|     g_preload_twist[9].u_h_preload_twist_mul  |                                   ntt46_p520_ntt46_mrec_modmul_pipe_29 |        176 |        176 |       0 |    0 |    121 |      0 |      0 |          1 |
+|     g_preload_twist[9].u_x_preload_twist_mul  |                                   ntt46_p520_ntt46_mrec_modmul_pipe_30 |        183 |        183 |       0 |    0 |    111 |      0 |      0 |          1 |
+|     u_h_stage0_even                           |            ntt46_p520_ntt46_zest_slot16_store_sameaddr__parameterized2 |        293 |        293 |       0 |    0 |      0 |      0 |     32 |          0 |
+|     u_h_stage0_odd                            |         ntt46_p520_ntt46_zest_slot16_store_sameaddr__parameterized2_31 |          2 |          2 |       0 |    0 |      0 |      0 |     32 |          0 |
+|     u_prod                                    |                                  ntt46_p520_ntt46_fact_top_prod_load16 |     101378 |      96051 |    1632 | 3695 |  92786 |     20 |    387 |        160 |
+|       u_core                                  | ntt46_p520_ntt46_fact_runtime_shared_pair_product16_streamed_bram_r512 |     101378 |      96051 |    1632 | 3695 |  92786 |     20 |    387 |        160 |
+|     u_x_stage0_even                           |            ntt46_p520_ntt46_zest_slot16_store_sameaddr__parameterized1 |        126 |        126 |       0 |    0 |      0 |      0 |     32 |          0 |
+|     u_x_stage0_odd                            |         ntt46_p520_ntt46_zest_slot16_store_sameaddr__parameterized1_32 |          2 |          2 |       0 |    0 |      0 |      0 |     32 |          0 |
++-----------------------------------------------+------------------------------------------------------------------------+------------+------------+---------+------+--------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+
